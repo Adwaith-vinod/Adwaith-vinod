@@ -39,7 +39,8 @@
 <!--START_SECTION:projects-->
 | Project | What it does | Stack | ⭐ | Last push |
 |---------|--------------|-------|----|-----------|
-| [**LENS**](https://github.com/Adwaith-vinod/LENS) | A Python-based semantic file search application that enables intelligent content discovery across documents using NLP and text similarity techniques. | `Python` | 0 | 2026-11-22 |
+| [**LENS**](https://github.com/Adwaith-vinod/LENS) | A Python-based semantic file search application that enables intelligent content discovery across documents using NLP and text similarity techniques. | `Python` | 0 | 2026-12-05 |
+| [**agentic-placement-system**](https://github.com/Adwaith-vinod/agentic-placement-system) | AI-powered multi-agent placement management and candidate verification platform | — | 0 | 2026-12-05 |
 | [**VisionControl**](https://github.com/Adwaith-vinod/VisionControl) | A computer vision-based application that enables hands-free VLC Media Player control using real-time hand gestures. | `Python` | 0 | 2026-11-03 |
 | [**StudyForge**](https://github.com/Adwaith-vinod/StudyForge) | An AI-powered learning platform designed to enhance productivity through smart study tools, personalized learning resources, and efficient study management. | `Python` | 0 | 2026-09-20 |
 | [**EduShare-offline-screen-sharing-app**](https://github.com/Adwaith-vinod/EduShare-offline-screen-sharing-app) | A Flutter-based offline screen-sharing application that enables seamless device-to-device screen sharing without requiring an internet connection. | `Dart` | 0 | 2026-06-04 |
@@ -55,6 +56,7 @@
 ## 🕒 Recent Activity
 
 <!--START_SECTION:activity-->
+- `2026-12-05` · [LENS](https://github.com/Adwaith-vinod/LENS) — Update ci.yml ([942b7bd](https://github.com/Adwaith-vinod/LENS/commit/942b7bd0e6dbd9128cd61c3623deba56cd177915))
 - `2026-11-03` · [VisionControl](https://github.com/Adwaith-vinod/VisionControl) — Update README.md ([8fd52bf](https://github.com/Adwaith-vinod/VisionControl/commit/8fd52bfbcfca1bb48f876913ed6c3f8546431c2d))
 - `2026-06-04` · [EduShare-offline-screen-sharing-app](https://github.com/Adwaith-vinod/EduShare-offline-screen-sharing-app) — Update README.md ([79f0d10](https://github.com/Adwaith-vinod/EduShare-offline-screen-sharing-app/commit/79f0d10225c6e9e11c4a25aac6e26e315fbecd06))
 <!--END_SECTION:activity-->
